@@ -16,7 +16,7 @@
     "notistack": "^3.0.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-redux": "^9.3.2"
+    "react-redux": "^9.3.3"
   },
   "scripts": {
     "start": "vite",
@@ -31,7 +31,7 @@
     "eslint": "^10.17.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.15.1",
-    "vite": "^8.4.5"
+    "vite": "^8.4.6"
   },
   "type": "module",
   "overrides": {
